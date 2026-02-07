@@ -1,0 +1,28 @@
+# Drug Extraction Pipeline Requirements
+# ======================================
+# Dependencies for the three-tier drug name extraction system
+
+# Core NLP
+spacy>=3.5.0,<4.0.0
+scispacy>=0.5.1
+
+# Fuzzy Matching (Tier 2)
+rapidfuzz>=3.0.0
+
+# HTTP Client for RxNorm API (Tier 3)
+requests>=2.31.0
+
+# Data Handling
+dataclasses; python_version<'3.7'
+
+# Optional: Enhanced Processing
+# Uncomment if you need these features
+# medspacy>=1.0.0           # For clinical context extraction
+# negspacy>=1.0.0           # For negation detection
+# pandas>=2.0.0             # For batch data processing
+# tqdm>=4.65.0              # For progress bars in batch operations
+
+# Development/Testing (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
