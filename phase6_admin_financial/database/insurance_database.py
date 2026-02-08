@@ -25,7 +25,8 @@ class InsuranceDatabase:
         os.makedirs(os.path.dirname(db_path), exist_ok=True)
         
         # Connect and create tables
-        self.conn = sqlite3.connect(db_path)
+        # Allow access from multiple threads (uvicorn threadpool uses worker threads)
+        self.conn = sqlite3.connect(db_path, check_same_thread=False)
         self.conn.row_factory = sqlite3.Row  # Access columns by name
         self.cursor = self.conn.cursor()
         
