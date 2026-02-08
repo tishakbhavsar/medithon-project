@@ -1,0 +1,50 @@
+drug_name,category,generic_covered,branded_covered,prior_auth,annual_limit_applicable
+Metformin,Diabetes,True,True,False,False
+Glimepiride,Diabetes,True,True,False,False
+Insulin Human,Diabetes,True,True,False,False
+Amlodipine,Cardiovascular,True,True,False,False
+Atenolol,Cardiovascular,True,True,False,False
+Atorvastatin,Cardiovascular,True,True,False,False
+Enalapril,Cardiovascular,True,True,False,False
+Lisinopril,Cardiovascular,True,True,False,False
+Metoprolol,Cardiovascular,True,True,False,False
+Simvastatin,Cardiovascular,True,True,False,False
+Aspirin,Cardiovascular,True,True,False,False
+Amoxicillin,Antibiotics,True,True,False,False
+Azithromycin,Antibiotics,True,True,False,False
+Ciprofloxacin,Antibiotics,True,True,False,False
+Omeprazole,Gastric,True,True,False,False
+Ranitidine,Gastric,True,True,False,False
+Paracetamol,Analgesics,True,True,False,False
+Diclofenac,Analgesics,True,True,False,False
+Sitagliptin,Diabetes,True,True,False,False
+Vildagliptin,Diabetes,True,True,False,False
+Empagliflozin,Diabetes,True,True,True,False
+Dapagliflozin,Diabetes,True,True,True,False
+Canagliflozin,Diabetes,True,True,True,False
+Rosuvastatin,Cardiovascular,True,True,False,False
+Clopidogrel,Cardiovascular,True,True,False,False
+Telmisartan,Cardiovascular,True,True,False,False
+Olmesartan,Cardiovascular,True,True,False,False
+Ezetimibe,Cardiovascular,True,True,False,False
+Rivaroxaban,Cardiovascular,True,True,True,False
+Insulin Glargine,Diabetes,True,True,True,False
+Insulin Detemir,Diabetes,True,True,True,False
+Insulin Aspart,Diabetes,True,True,True,False
+Liraglutide,Diabetes,True,True,True,True
+Dulaglutide,Diabetes,True,True,True,True
+Trastuzumab,Oncology,False,True,True,True
+Rituximab,Oncology,False,True,True,True
+Bevacizumab,Oncology,False,True,True,True
+Pembrolizumab,Oncology,False,True,True,True
+Nivolumab,Oncology,False,True,True,True
+Adalimumab,Immunology,False,True,True,True
+Etanercept,Immunology,False,True,True,True
+Infliximab,Immunology,False,True,True,True
+Salbutamol,Respiratory,True,True,False,False
+Budesonide,Respiratory,True,True,False,False
+Montelukast,Respiratory,True,True,False,False
+Levothyroxine,Endocrine,True,True,False,False
+Pregabalin,Neurological,True,True,False,False
+Gabapentin,Neurological,True,True,False,False
+Tamsulosin,Urology,True,True,False,False

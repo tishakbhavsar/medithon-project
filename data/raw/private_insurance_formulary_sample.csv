@@ -1,0 +1,21 @@
+drug_name,category,generic_covered,branded_covered,prior_auth
+Metformin,Diabetes,True,True,False
+Glimepiride,Diabetes,True,True,False
+Insulin Human,Diabetes,True,True,False
+Amlodipine,Cardiovascular,True,True,False
+Atenolol,Cardiovascular,True,True,False
+Atorvastatin,Cardiovascular,True,True,False
+Enalapril,Cardiovascular,True,True,False
+Aspirin,Cardiovascular,True,True,False
+Sitagliptin,Diabetes,True,True,False
+Empagliflozin,Diabetes,True,True,True
+Rosuvastatin,Cardiovascular,True,True,False
+Clopidogrel,Cardiovascular,True,True,False
+Telmisartan,Cardiovascular,True,True,False
+Insulin Glargine,Diabetes,True,True,True
+Liraglutide,Diabetes,True,True,True
+Dapagliflozin,Diabetes,True,True,True
+Adalimumab,Immunology,False,True,True
+Rituximab,Oncology,False,True,True
+Trastuzumab,Oncology,False,True,True
+Bevacizumab,Oncology,False,True,True

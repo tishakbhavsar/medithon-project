@@ -1,0 +1,331 @@
+[
+  {
+    "id": "Metformin",
+    "node_type": "Drug",
+    "inn": "Metformin",
+    "therapeutic_class": "Antidiabetic",
+    "rxcui": "6809",
+    "approval_status": "Approved",
+    "schedule": "H",
+    "manufacturer": "Multiple",
+    "mrp_inr": 12.5,
+    "jan_aushadhi_price": 4.5,
+    "nlem_listed": true
+  },
+  {
+    "id": "Glimepiride",
+    "node_type": "Drug",
+    "inn": "Glimepiride",
+    "therapeutic_class": "Antidiabetic",
+    "rxcui": "25789"
+  },
+  {
+    "id": "Insulin Glargine",
+    "node_type": "Drug",
+    "inn": "Insulin Glargine",
+    "therapeutic_class": "Antidiabetic",
+    "rxcui": "274783",
+    "approval_status": "Approved",
+    "schedule": "H",
+    "manufacturer": "Sanofi"
+  },
+  {
+    "id": "Sitagliptin",
+    "node_type": "Drug",
+    "inn": "Sitagliptin",
+    "therapeutic_class": "Antidiabetic",
+    "rxcui": "593411"
+  },
+  {
+    "id": "Amlodipine",
+    "node_type": "Drug",
+    "inn": "Amlodipine",
+    "therapeutic_class": "Antihypertensive",
+    "rxcui": "17767",
+    "approval_status": "Approved",
+    "schedule": "H",
+    "manufacturer": "Multiple",
+    "mrp_inr": 15.0,
+    "jan_aushadhi_price": 5.0,
+    "nlem_listed": true
+  },
+  {
+    "id": "Atorvastatin",
+    "node_type": "Drug",
+    "inn": "Atorvastatin",
+    "therapeutic_class": "Statin",
+    "rxcui": "83367",
+    "approval_status": "Approved",
+    "schedule": "H",
+    "manufacturer": "Multiple",
+    "mrp_inr": 45.0,
+    "jan_aushadhi_price": 18.0,
+    "nlem_listed": true
+  },
+  {
+    "id": "Lisinopril",
+    "node_type": "Drug",
+    "inn": "Lisinopril",
+    "therapeutic_class": "ACE Inhibitor",
+    "rxcui": "29046"
+  },
+  {
+    "id": "Metoprolol",
+    "node_type": "Drug",
+    "inn": "Metoprolol",
+    "therapeutic_class": "Beta Blocker",
+    "rxcui": "6918"
+  },
+  {
+    "id": "Clopidogrel",
+    "node_type": "Drug",
+    "inn": "Clopidogrel",
+    "therapeutic_class": "Antiplatelet",
+    "rxcui": "32968"
+  },
+  {
+    "id": "Amoxicillin",
+    "node_type": "Drug",
+    "inn": "Amoxicillin",
+    "therapeutic_class": "Antibiotic",
+    "rxcui": "723",
+    "approval_status": "Approved",
+    "schedule": "H",
+    "manufacturer": "Multiple",
+    "mrp_inr": 25.0,
+    "jan_aushadhi_price": 10.0,
+    "nlem_listed": true
+  },
+  {
+    "id": "Azithromycin",
+    "node_type": "Drug",
+    "inn": "Azithromycin",
+    "therapeutic_class": "Antibiotic",
+    "rxcui": "18631",
+    "mrp_inr": 35.0,
+    "jan_aushadhi_price": 15.0,
+    "nlem_listed": true
+  },
+  {
+    "id": "Ciprofloxacin",
+    "node_type": "Drug",
+    "inn": "Ciprofloxacin",
+    "therapeutic_class": "Antibiotic",
+    "rxcui": "2551"
+  },
+  {
+    "id": "Paracetamol",
+    "node_type": "Drug",
+    "inn": "Acetaminophen",
+    "therapeutic_class": "Analgesic",
+    "rxcui": "161",
+    "mrp_inr": 5.0,
+    "jan_aushadhi_price": 1.5,
+    "nlem_listed": true
+  },
+  {
+    "id": "Ibuprofen",
+    "node_type": "Drug",
+    "inn": "Ibuprofen",
+    "therapeutic_class": "NSAID",
+    "rxcui": "5640"
+  },
+  {
+    "id": "Diclofenac",
+    "node_type": "Drug",
+    "inn": "Diclofenac",
+    "therapeutic_class": "NSAID",
+    "rxcui": "3355"
+  },
+  {
+    "id": "Omeprazole",
+    "node_type": "Drug",
+    "inn": "Omeprazole",
+    "therapeutic_class": "PPI",
+    "rxcui": "7646",
+    "mrp_inr": 20.0,
+    "jan_aushadhi_price": 8.0,
+    "nlem_listed": true
+  },
+  {
+    "id": "Pantoprazole",
+    "node_type": "Drug",
+    "inn": "Pantoprazole",
+    "therapeutic_class": "PPI",
+    "rxcui": "40790"
+  },
+  {
+    "id": "AMPK",
+    "node_type": "Target",
+    "target_type": "Protein Kinase",
+    "gene": "PRKAA1"
+  },
+  {
+    "id": "HMG-CoA Reductase",
+    "node_type": "Target",
+    "target_type": "Enzyme",
+    "gene": "HMGCR"
+  },
+  {
+    "id": "L-type Calcium Channel",
+    "node_type": "Target",
+    "target_type": "Ion Channel",
+    "gene": "CACNA1C"
+  },
+  {
+    "id": "ACE",
+    "node_type": "Target",
+    "target_type": "Enzyme",
+    "gene": "ACE"
+  },
+  {
+    "id": "Beta-1 Adrenergic Receptor",
+    "node_type": "Target",
+    "target_type": "GPCR",
+    "gene": "ADRB1"
+  },
+  {
+    "id": "P2Y12 Receptor",
+    "node_type": "Target",
+    "target_type": "GPCR",
+    "gene": "P2RY12"
+  },
+  {
+    "id": "Penicillin-Binding Protein",
+    "node_type": "Target",
+    "target_type": "Enzyme",
+    "gene": "PBP"
+  },
+  {
+    "id": "COX-2",
+    "node_type": "Target",
+    "target_type": "Enzyme",
+    "gene": "PTGS2"
+  },
+  {
+    "id": "H+/K+ ATPase",
+    "node_type": "Target",
+    "target_type": "Enzyme",
+    "gene": "ATP4A"
+  },
+  {
+    "id": "Glucose Metabolism",
+    "node_type": "Pathway",
+    "pathway_id": "hsa04910"
+  },
+  {
+    "id": "Cholesterol Biosynthesis",
+    "node_type": "Pathway",
+    "pathway_id": "hsa00100"
+  },
+  {
+    "id": "Calcium Signaling",
+    "node_type": "Pathway",
+    "pathway_id": "hsa04020"
+  },
+  {
+    "id": "RAAS Pathway",
+    "node_type": "Pathway",
+    "pathway_id": "hsa04614"
+  },
+  {
+    "id": "Prostaglandin Synthesis",
+    "node_type": "Pathway",
+    "pathway_id": "hsa00590"
+  },
+  {
+    "id": "NCT00000620",
+    "node_type": "ClinicalTrial",
+    "title": "Diabetes Control and Complications Trial",
+    "phase": "Phase 3",
+    "status": "Completed"
+  },
+  {
+    "id": "NCT00327691",
+    "node_type": "ClinicalTrial",
+    "title": "ACCORD: Action to Control Cardiovascular Risk",
+    "phase": "Phase 3",
+    "status": "Completed"
+  },
+  {
+    "id": "NCT00327015",
+    "node_type": "ClinicalTrial",
+    "title": "ALLHAT: Antihypertensive Treatment",
+    "phase": "Phase 3",
+    "status": "Completed"
+  },
+  {
+    "id": "NCT00327496",
+    "node_type": "ClinicalTrial",
+    "title": "ASCOT-LLA: Lipid Lowering Arm",
+    "phase": "Phase 3",
+    "status": "Completed"
+  },
+  {
+    "id": "NCT00222573",
+    "node_type": "ClinicalTrial",
+    "title": "CURE: Clopidogrel in Unstable Angina",
+    "phase": "Phase 3",
+    "status": "Completed"
+  },
+  {
+    "id": "ICMR Diabetes Management 2023",
+    "node_type": "ClinicalGuideline",
+    "source": "ICMR",
+    "therapeutic_area": "Diabetes"
+  },
+  {
+    "id": "ICMR Hypertension Guidelines 2023",
+    "node_type": "ClinicalGuideline",
+    "source": "ICMR",
+    "therapeutic_area": "Hypertension"
+  },
+  {
+    "id": "AHA/ACC Lipid Management",
+    "node_type": "ClinicalGuideline",
+    "source": "AHA/ACC",
+    "therapeutic_area": "Cardiovascular"
+  },
+  {
+    "id": "WHO Essential Medicines - Antibiotics",
+    "node_type": "ClinicalGuideline",
+    "source": "WHO",
+    "therapeutic_area": "Infectious Disease"
+  },
+  {
+    "id": "HDFC Ergo_HDFC Ergo Optima Secure",
+    "node_type": "InsurancePlan",
+    "insurer": "HDFC Ergo",
+    "plan_name": "HDFC Ergo Optima Secure",
+    "annual_limit_inr": 5000000,
+    "copay_percentage": null,
+    "network_hospitals": null
+  },
+  {
+    "id": "ICICI Lombard_ICICI Lombard Complete Health Insurance",
+    "node_type": "InsurancePlan",
+    "insurer": "ICICI Lombard",
+    "plan_name": "ICICI Lombard Complete Health Insurance",
+    "annual_limit_inr": 500000,
+    "copay_percentage": 20.0,
+    "network_hospitals": 7000
+  },
+  {
+    "id": "Star Health_Star Comprehensive Insurance",
+    "node_type": "InsurancePlan",
+    "insurer": "Star Health",
+    "plan_name": "Star Comprehensive Insurance",
+    "annual_limit_inr": 1000000,
+    "copay_percentage": 10.0,
+    "network_hospitals": 14000
+  },
+  {
+    "id": "Test Insurance Co_Comprehensive Health Plan",
+    "node_type": "InsurancePlan",
+    "insurer": "Test Insurance Co",
+    "plan_name": "Comprehensive Health Plan",
+    "annual_limit_inr": 10000000,
+    "copay_percentage": 10.0,
+    "network_hospitals": 15000
+  }
+]

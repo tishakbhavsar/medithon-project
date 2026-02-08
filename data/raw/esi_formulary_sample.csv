@@ -1,0 +1,31 @@
+drug_name,category,coverage
+Metformin,Medicines for Diabetes,Full
+Glimepiride,Medicines for Diabetes,Full
+Insulin Human,Medicines for Diabetes,Full
+Amlodipine,Cardiovascular Medicines,Full
+Atenolol,Cardiovascular Medicines,Full
+Atorvastatin,Cardiovascular Medicines,Full
+Enalapril,Cardiovascular Medicines,Full
+Lisinopril,Cardiovascular Medicines,Full
+Metoprolol,Cardiovascular Medicines,Full
+Simvastatin,Cardiovascular Medicines,Full
+Aspirin,Analgesics,Full
+Diclofenac,Analgesics,Full
+Paracetamol,Analgesics,Full
+Ibuprofen,Analgesics,Full
+Amoxicillin,Antibacterials,Full
+Azithromycin,Antibacterials,Full
+Ciprofloxacin,Antibacterials,Full
+Doxycycline,Antibacterials,Full
+Omeprazole,Medicines for Gastric Disorders,Full
+Ranitidine,Medicines for Gastric Disorders,Full
+Tetanus Toxoid,Vaccines,Full
+Hepatitis B Vaccine,Vaccines,Full
+Povidone Iodine,Antiseptics,Full
+Chlorhexidine,Antiseptics,Full
+Oral Rehydration Salts,Rehydration,Full
+Salbutamol,Respiratory,Full
+Cetirizine,Antihistamines,Full
+Betamethasone,Corticosteroids,Full
+Mupirocin,Topical Antibiotics,Full
+Vitamin B Complex,Vitamins,Full

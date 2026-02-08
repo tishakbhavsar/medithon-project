@@ -1,0 +1,21 @@
+Drug Name,Generic Name,Approval Status,Approval Date,Approved Indications,Restricted Indications,Schedule,Warnings,Manufacturer
+Metolar,metoprolol,Approved,2010-03-15,Hypertension;Angina;Heart failure,,H,Monitor heart rate;Avoid sudden discontinuation,Various
+Atenolol,atenolol,Approved,2008-06-20,Hypertension;Angina,,H,Contraindicated in asthma;Monitor pulse,Various
+Lisinopril,lisinopril,Approved,2012-01-10,Hypertension;Heart failure;Post-MI,,H,Monitor kidney function;Check potassium levels,Various
+Enalapril,enalapril,Approved,2009-08-25,Hypertension;Heart failure,,H,Monitor kidney function;Check potassium levels,Various
+Amlodipine,amlodipine,Approved,2011-05-30,Hypertension;Angina,,H,Monitor for peripheral edema,Various
+Metformin,metformin,Approved,2005-11-12,Type 2 Diabetes,,H,Monitor kidney function;Risk of lactic acidosis,Various
+Glimepiride,glimepiride,Approved,2010-09-18,Type 2 Diabetes,,H,Risk of hypoglycemia;Monitor blood glucose,Various
+Insulin Human,insulin human,Approved,2007-04-22,Type 1 and Type 2 Diabetes,,H1,Risk of hypoglycemia;Requires refrigeration,Various
+Simvastatin,simvastatin,Approved,2009-12-05,Dyslipidemia;Cardiovascular risk reduction,,H,Monitor liver enzymes;Risk of myopathy,Various
+Atorvastatin,atorvastatin,Approved,2011-07-14,Dyslipidemia;Cardiovascular risk reduction,,H,Monitor liver enzymes;Risk of myopathy,Various
+Aspirin,aspirin,Approved,1990-01-01,Pain;Fever;Inflammation;Cardiovascular prophylaxis,,,Risk of GI bleeding;Reye syndrome in children,Various
+Paracetamol,paracetamol,Approved,1985-01-01,Pain;Fever,,,Risk of liver toxicity in overdose,Various
+Ibuprofen,ibuprofen,Approved,1995-03-20,Pain;Fever;Inflammation,,,Risk of GI bleeding;Contraindicated in severe heart failure,Various
+Diclofenac,diclofenac,Approved,1998-06-15,Pain;Inflammation,,H,Risk of GI bleeding;Cardiovascular events,Various
+Cefixime,cefixime,Approved,2008-11-22,Bacterial infections,,H1,Allergy risk;Complete full course,Various
+Azithromycin,azithromycin,Approved,2009-02-28,Bacterial infections,,H1,Risk of cardiac arrhythmias;Complete full course,Various
+Amoxicillin,amoxicillin,Approved,1992-04-10,Bacterial infections,,H1,Allergy risk;Complete full course,Various
+Ciprofloxacin,ciprofloxacin,Approved,2000-08-05,Bacterial infections,,H1,Tendon damage risk;Complete full course,Various
+Omeprazole,omeprazole,Approved,2006-10-18,GERD;Peptic ulcer,,H,Long-term use: risk of vitamin B12 deficiency,Various
+Ranitidine,ranitidine,Banned,2020-04-01,GERD;Peptic ulcer,All indications,H,Contamination with NDMA;Banned by CDSCO,Various

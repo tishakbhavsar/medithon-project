@@ -1,0 +1,222 @@
+[
+  {
+    "inn_name": "metoprolol",
+    "dosage_form": "tablet",
+    "strength": "50mg",
+    "price_inr": 18.5,
+    "quantity": 10,
+    "price_per_unit": 1.85,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 45.0
+  },
+  {
+    "inn_name": "metoprolol",
+    "dosage_form": "tablet er",
+    "strength": "50mg",
+    "price_inr": 26.0,
+    "quantity": 10,
+    "price_per_unit": 2.6,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 65.0
+  },
+  {
+    "inn_name": "atenolol",
+    "dosage_form": "tablet",
+    "strength": "50mg",
+    "price_inr": 15.2,
+    "quantity": 10,
+    "price_per_unit": 1.52,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 35.0
+  },
+  {
+    "inn_name": "atenolol",
+    "dosage_form": "tablet",
+    "strength": "100mg",
+    "price_inr": 22.5,
+    "quantity": 10,
+    "price_per_unit": 2.25,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 50.0
+  },
+  {
+    "inn_name": "lisinopril",
+    "dosage_form": "tablet",
+    "strength": "5mg",
+    "price_inr": 32.0,
+    "quantity": 10,
+    "price_per_unit": 3.2,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 80.0
+  },
+  {
+    "inn_name": "lisinopril",
+    "dosage_form": "tablet",
+    "strength": "10mg",
+    "price_inr": 48.0,
+    "quantity": 10,
+    "price_per_unit": 4.8,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 120.0
+  },
+  {
+    "inn_name": "enalapril",
+    "dosage_form": "tablet",
+    "strength": "5mg",
+    "price_inr": 30.0,
+    "quantity": 10,
+    "price_per_unit": 3.0,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 75.0
+  },
+  {
+    "inn_name": "enalapril",
+    "dosage_form": "tablet",
+    "strength": "10mg",
+    "price_inr": 44.0,
+    "quantity": 10,
+    "price_per_unit": 4.4,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 110.0
+  },
+  {
+    "inn_name": "amlodipine",
+    "dosage_form": "tablet",
+    "strength": "5mg",
+    "price_inr": 16.0,
+    "quantity": 10,
+    "price_per_unit": 1.6,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 40.0
+  },
+  {
+    "inn_name": "amlodipine",
+    "dosage_form": "tablet",
+    "strength": "10mg",
+    "price_inr": 24.0,
+    "quantity": 10,
+    "price_per_unit": 2.4,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 60.0
+  },
+  {
+    "inn_name": "metformin",
+    "dosage_form": "tablet",
+    "strength": "500mg",
+    "price_inr": 10.0,
+    "quantity": 10,
+    "price_per_unit": 1.0,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 25.0
+  },
+  {
+    "inn_name": "metformin",
+    "dosage_form": "tablet",
+    "strength": "850mg",
+    "price_inr": 14.0,
+    "quantity": 10,
+    "price_per_unit": 1.4,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 35.0
+  },
+  {
+    "inn_name": "glimepiride",
+    "dosage_form": "tablet",
+    "strength": "1mg",
+    "price_inr": 18.0,
+    "quantity": 10,
+    "price_per_unit": 1.8,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 45.0
+  },
+  {
+    "inn_name": "glimepiride",
+    "dosage_form": "tablet",
+    "strength": "2mg",
+    "price_inr": 26.0,
+    "quantity": 10,
+    "price_per_unit": 2.6,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 65.0
+  },
+  {
+    "inn_name": "insulin human",
+    "dosage_form": "injection",
+    "strength": "100IU/ml",
+    "price_inr": 128.0,
+    "quantity": 1,
+    "price_per_unit": 128.0,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 320.0
+  },
+  {
+    "inn_name": "simvastatin",
+    "dosage_form": "tablet",
+    "strength": "10mg",
+    "price_inr": 22.0,
+    "quantity": 10,
+    "price_per_unit": 2.2,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 55.0
+  },
+  {
+    "inn_name": "simvastatin",
+    "dosage_form": "tablet",
+    "strength": "20mg",
+    "price_inr": 34.0,
+    "quantity": 10,
+    "price_per_unit": 3.4,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 85.0
+  },
+  {
+    "inn_name": "atorvastatin",
+    "dosage_form": "tablet",
+    "strength": "10mg",
+    "price_inr": 26.0,
+    "quantity": 10,
+    "price_per_unit": 2.6,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 65.0
+  },
+  {
+    "inn_name": "atorvastatin",
+    "dosage_form": "tablet",
+    "strength": "20mg",
+    "price_inr": 38.0,
+    "quantity": 10,
+    "price_per_unit": 3.8,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 95.0
+  },
+  {
+    "inn_name": "aspirin",
+    "dosage_form": "tablet",
+    "strength": "75mg",
+    "price_inr": 6.0,
+    "quantity": 10,
+    "price_per_unit": 0.6,
+    "source": "Jan Aushadhi",
+    "source_date": "2026-02-08",
+    "mrp_inr": 15.0
+  }
+]

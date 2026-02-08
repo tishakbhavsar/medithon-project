@@ -1,0 +1,14 @@
+======================================================================
+SCRAPING SUMMARY
+======================================================================
+
+CDSCO Data:
+  Approvals: 93
+  Schedules: 0
+  Manufacturers: 3
+
+Jan Aushadhi Data:
+  Prices: 0
+  Stores: 0
+
+Timestamp: 2026-02-08 07:14:42

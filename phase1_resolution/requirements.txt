@@ -1,0 +1,15 @@
+# Phase 1 — Brand Resolution Requirements
+
+# RxNorm API client
+requests>=2.31.0
+
+# Future: India brand data sources
+# beautifulsoup4>=4.12.0  # For web scraping CDSCO/1mg
+# pandas>=2.1.0           # For data processing
+
+# Future: WHO INN database
+# openpyxl>=3.1.0        # For reading WHO INN Excel files
+
+# Development
+# pytest>=7.4.0          # For testing
+# black>=23.0.0          # For code formatting

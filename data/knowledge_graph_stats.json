@@ -1,0 +1,26 @@
+{
+  "nodes": {
+    "total": 44,
+    "by_type": {
+      "Drug": 17,
+      "Target": 9,
+      "Pathway": 5,
+      "ClinicalTrial": 5,
+      "ClinicalGuideline": 4,
+      "InsurancePlan": 4
+    }
+  },
+  "edges": {
+    "total": 49,
+    "by_type": {
+      "TARGETS": 11,
+      "AFFECTS_PATHWAY": 6,
+      "TESTED_IN": 5,
+      "RECOMMENDS": 10,
+      "COVERS": 17
+    }
+  },
+  "metrics": {
+    "density": 0.025898520084566595
+  }
+}

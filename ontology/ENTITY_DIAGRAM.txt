@@ -1,0 +1,200 @@
+# Phase 0 — Entity Relationship Diagram
+
+```
+                                    ONTOLOGY HIERARCHY
+                                    ==================
+
+                              ┌───────────────────────┐
+                              │    DrugMolecule       │
+                              │  (Canonical Science)  │
+                              │  ID: ChEMBL/PubChem   │
+                              └───────────┬───────────┘
+                                          │
+                    ┌─────────────────────┼─────────────────────┐
+                    │                     │                     │
+                    │                     │                     │
+         ┌──────────▼──────────┐ ┌───────▼────────┐  ┌────────▼─────────┐
+         │      SaltForm       │ │     Brand       │  │  ActiveIngredient│
+         │  (1-to-many)        │ │  (1-to-many)    │  │  ID: WHO INN     │
+         │ ID: INN + salt      │ │ ID: Brand+Mfr+  │  └──────────────────┘
+         └─────────────────────┘ │     Country     │
+                                 └────────┬─────────┘
+                                          │
+                                          │ manufactured_by
+                                          │ (1-to-1, mandatory)
+                                          │
+                                 ┌────────▼─────────┐
+                                 │   Manufacturer   │
+                                 │ ID: DUNS/Reg ID  │
+                                 └──────────────────┘
+
+
+                              DRUG PRODUCT HIERARCHY
+                              ======================
+
+                              ┌───────────────────┐
+                              │       Drug        │
+                              │ ID: RxNorm RxCUI  │
+                              └─────────┬─────────┘
+                                        │
+                                        │ has_active_ingredient
+                                        │
+                              ┌─────────▼─────────┐
+                              │ ActiveIngredient  │
+                              │   ID: WHO INN     │
+                              └─────────┬─────────┘
+                                        │
+                    ┌───────────────────┴───────────────────┐
+                    │                                       │
+                    │ targets                               │ modulates_pathway
+                    │                                       │
+         ┌──────────▼──────────┐                 ┌─────────▼──────────┐
+         │  BiologicalTarget   │                 │      Pathway       │
+         │  ID: UniProt        │                 │ ID: Reactome/KEGG  │
+         └─────────────────────┘                 └────────────────────┘
+
+
+                              CLINICAL RELATIONSHIPS
+                              ======================
+
+                              ┌───────────────────┐
+                              │       Drug        │
+                              │ ID: RxNorm RxCUI  │
+                              └─────────┬─────────┘
+                                        │
+           ┌────────────────────────────┼────────────────────────────┐
+           │                            │                            │
+           │ approved_for               │ studied_in                 │ guideline_
+           │ contraindicated_in         │                            │ recommended_for
+           │                            │                            │
+  ┌────────▼─────────┐        ┌────────▼────────┐        ┌─────────▼──────────┐
+  │    Condition     │        │  ClinicalTrial  │        │     Guideline      │
+  │ ID: ICD-10 +     │        │  ID: NCT ID     │        │ ID: Source+Year+   │
+  │     SNOMED       │        └─────────────────┘        │     Topic          │
+  └──────────────────┘                                   └────────────────────┘
+
+
+                              REGULATORY & EVIDENCE
+                              =====================
+
+                        ┌─────────────────────────┐
+                        │   RegulatoryApproval    │
+                        │ ID: Agency+Drug+Date    │
+                        └─────────────────────────┘
+
+                        ┌─────────────────────────┐
+                        │   EvidenceStatement     │
+                        │ ID: Content Hash        │
+                        │ (Subject, Pred, Object, │
+                        │      Source)            │
+                        └─────────────────────────┘
+
+
+                              CARDINALITY CONSTRAINTS
+                              =======================
+
+                    DrugMolecule 1 ──────> * Brand
+                    DrugMolecule 1 ──────> * SaltForm
+                    Brand 1 ──────> 1 Manufacturer (mandatory)
+
+
+                              COMPLETE ENTITY LIST
+                              ====================
+
+    ┌─────────────────────────────────────────────────────────────┐
+    │ ID │ Entity               │ Canonical ID                     │
+    ├────┼──────────────────────┼──────────────────────────────────┤
+    │ 1  │ DrugMolecule         │ ChEMBL ID / PubChem CID          │
+    │ 2  │ Drug                 │ RxNorm RxCUI                     │
+    │ 3  │ ActiveIngredient     │ WHO INN                          │
+    │ 4  │ SaltForm             │ INN + salt suffix                │
+    │ 5  │ Brand                │ Brand + Manufacturer + Country   │
+    │ 6  │ Manufacturer         │ DUNS or Registration ID          │
+    │ 7  │ BiologicalTarget     │ UniProt ID                       │
+    │ 8  │ Pathway              │ Reactome ID / KEGG ID            │
+    │ 9  │ Condition            │ ICD-10 + SNOMED CT               │
+    │ 10 │ ClinicalTrial        │ NCT ID                           │
+    │ 11 │ Guideline            │ Source + Year + Topic hash       │
+    │ 12 │ RegulatoryApproval   │ Agency + Drug + Date             │
+    │ 13 │ EvidenceStatement    │ SHA-256 content hash             │
+    └────┴──────────────────────┴──────────────────────────────────┘
+
+
+                              COMPLETE PREDICATE LIST
+                              =======================
+
+    ┌──────────────────────────────────────────────────────────────────┐
+    │ # │ Predicate                  │ Domain → Range                  │
+    ├───┼────────────────────────────┼─────────────────────────────────┤
+    │ 1 │ has_active_ingredient      │ Drug → ActiveIngredient         │
+    │ 2 │ has_salt_form              │ DrugMolecule → SaltForm         │
+    │ 3 │ has_brand                  │ DrugMolecule → Brand            │
+    │ 4 │ manufactured_by            │ Brand → Manufacturer            │
+    │ 5 │ targets                    │ Drug|ActiveIng → BioTarget      │
+    │ 6 │ modulates_pathway          │ Drug|ActiveIng → Pathway        │
+    │ 7 │ approved_for               │ Drug → Condition                │
+    │ 8 │ contraindicated_in         │ Drug → Condition                │
+    │ 9 │ studied_in                 │ Drug → ClinicalTrial            │
+    │ 10│ guideline_recommended_for  │ Drug → Guideline                │
+    └───┴────────────────────────────┴─────────────────────────────────┘
+
+
+                              EXAMPLE: METOPROLOL
+                              ===================
+
+                    ┌──────────────────────────┐
+                    │ DrugMolecule             │
+                    │ CHEMBL123456             │
+                    │ "Metoprolol"             │
+                    └────────────┬─────────────┘
+                                 │
+          ┌──────────────────────┼──────────────────────┐
+          │                      │                      │
+          │                      │                      │
+    ┌─────▼──────┐      ┌───────▼────────┐    ┌───────▼────────┐
+    │ SaltForm   │      │ Brand          │    │ Brand          │
+    │ metoprolol_│      │ LOPRESSOR_     │    │ BETALOC_       │
+    │ tartrate   │      │ NOVARTIS_US    │    │ ASTRAZENECA_IN │
+    └────────────┘      └────────┬───────┘    └────────┬───────┘
+                                 │                     │
+                                 │                     │
+                        ┌────────▼────────┐   ┌────────▼────────┐
+                        │ Manufacturer    │   │ Manufacturer    │
+                        │ NOVARTIS        │   │ ASTRAZENECA     │
+                        │ Country: CH     │   │ Country: GB     │
+                        └─────────────────┘   └─────────────────┘
+
+
+                              DATA FLOW
+                              =========
+
+    1. Extract drug from text
+    2. Identify DrugMolecule (ChEMBL/PubChem lookup)
+    3. Link to Brand (country-specific)
+    4. Verify Manufacturer (mandatory 1-to-1)
+    5. Identify SaltForm if applicable
+    6. Create evidence statements with proper IDs
+    7. Validate all triples against predicate whitelist
+
+
+                              KEY PRINCIPLES
+                              ==============
+
+    ✅ DrugMolecule is the highest-level entity (canonical science node)
+    ✅ Brand captures commercial names + country + manufacturer
+    ✅ Every Brand MUST link to exactly 1 Manufacturer
+    ✅ SaltForm links to DrugMolecule (not ActiveIngredient)
+    ✅ All relationships validated by predicate whitelist
+    ✅ All IDs validated by regex patterns
+    ✅ Cardinality rules non-negotiable
+
+
+                              COUNTRY SUPPORT
+                              ===============
+
+    Supported via Brand entity:
+    - India (IN): Cipla, Sun Pharma, Dr. Reddy's, etc.
+    - United States (US): Novartis, AstraZeneca, Pfizer, etc.
+    - Europe: UK, Germany, France, etc.
+    - Global: Same DrugMolecule, different Brands per country
+```

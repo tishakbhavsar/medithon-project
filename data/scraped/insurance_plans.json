@@ -1,0 +1,50 @@
+{
+  "star_health": {
+    "plan_id": "STAR_COMPREHENSIVE_2024",
+    "plan_name": "Star Comprehensive Insurance",
+    "plan_type": "private",
+    "coverage_tier": "comprehensive",
+    "copay_percentage": 10.0,
+    "annual_limit_inr": 1000000,
+    "network_hospitals": 14000,
+    "insurer": "Star Health Insurance",
+    "premium_estimate_inr_yearly": 12000,
+    "website": "https://www.starhealth.in",
+    "data_source": "fallback_curated"
+  },
+  "icici_lombard": {
+    "plan_id": "ICICI_COMPLETE_2024",
+    "plan_name": "ICICI Lombard Complete Health Insurance",
+    "plan_type": "private",
+    "coverage_tier": "comprehensive",
+    "copay_percentage": 20.0,
+    "annual_limit_inr": 500000,
+    "network_hospitals": 7000,
+    "insurer": "ICICI Lombard",
+    "premium_estimate_inr_yearly": 9000,
+    "website": "https://www.icicilombard.com",
+    "data_source": "fallback_curated"
+  },
+  "hdfc_ergo": {
+    "plan_id": "HDFC_OPTIMA_2024",
+    "plan_name": "HDFC Ergo Optima Secure",
+    "insurer": "HDFC Ergo",
+    "plan_type": "private",
+    "coverage_tier": "comprehensive",
+    "website": "https://www.hdfcergo.com/health-insurance/optima-secure",
+    "scraped_at": "2026-02-08T05:59:13.851652",
+    "annual_limit_inr": 5000000,
+    "features": [
+      "Coverage:Choose between wide range of base cover from ₹5 lacs to 2 crores",
+      "Policy Options:You can buy individual and family floater options",
+      "Support devices:We cover costs towards the cervical collar, braces, belts etc",
+      "Daily Hospital Cash on Shared Hospital Stay",
+      "No Medical Test Upto 45 Years",
+      "You can enjoy up to 65% discount every year by choosing to pay a little bit more",
+      "No Room Rent Restrictions",
+      "Cost of Kits:We cover cost for delivery kit, orthokit and recovery kit.",
+      "60 Days Pre and 180 Days Post Hospitalisation",
+      "Procedure Charges:We cover costs towards gauze, cotton, crepe bandage, surgical tape etc"
+    ]
+  }
+}

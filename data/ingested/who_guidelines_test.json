@@ -1,0 +1,126 @@
+[
+  {
+    "guideline_id": "WHO_Hypertension_2021",
+    "source": "WHO",
+    "title": "WHO Guidelines for Management of Hypertension",
+    "year": 2021,
+    "country": "GLOBAL",
+    "condition": "Hypertension",
+    "guideline_type": "Treatment",
+    "category": "Hypertension",
+    "recommendations": [
+      {
+        "recommendation_id": "3e7caefd4718ee07",
+        "guideline_id": "WHO_Hypertension_2021",
+        "recommendation_text": "For adults with hypertension, we recommend first-line treatment with ACE inhibitors (e.g., enalapril, lisinopril) or calcium channel blockers (e.g., amlodipine)",
+        "drug_class": "ACE Inhibitors, Calcium Channel Blockers",
+        "line_of_therapy": "first-line",
+        "recommendation_class": "Class I",
+        "evidence_level": "Level A",
+        "population": "Adults with hypertension",
+        "condition": "Hypertension"
+      },
+      {
+        "recommendation_id": "e750c98fc409de38",
+        "guideline_id": "WHO_Hypertension_2021",
+        "recommendation_text": "For adults with hypertension and diabetes, we recommend ACE inhibitors or ARBs as first-line therapy",
+        "drug_class": "ACE Inhibitors, ARBs",
+        "line_of_therapy": "first-line",
+        "recommendation_class": "Class I",
+        "evidence_level": "Level B",
+        "population": "Adults with hypertension and diabetes",
+        "condition": "Hypertension with Diabetes"
+      },
+      {
+        "recommendation_id": "12d5b03474b8b968",
+        "guideline_id": "WHO_Hypertension_2021",
+        "recommendation_text": "Beta-blockers (e.g., atenolol, metoprolol) may be considered as alternative or add-on therapy for hypertension",
+        "drug_class": "Beta-Blockers",
+        "line_of_therapy": "alternative",
+        "recommendation_class": "Class IIa",
+        "evidence_level": "Level B",
+        "population": "Adults with hypertension",
+        "condition": "Hypertension"
+      }
+    ]
+  },
+  {
+    "guideline_id": "WHO_Diabetes_2020",
+    "source": "WHO",
+    "title": "WHO Guidelines for Management of Type 2 Diabetes",
+    "year": 2020,
+    "country": "GLOBAL",
+    "condition": "Diabetes",
+    "guideline_type": "Treatment",
+    "category": "Diabetes",
+    "recommendations": [
+      {
+        "recommendation_id": "a65d8688fc4788b5",
+        "guideline_id": "WHO_Diabetes_2020",
+        "recommendation_text": "For adults with type 2 diabetes, we recommend metformin as first-line therapy in addition to lifestyle interventions",
+        "drug_class": "Biguanides",
+        "line_of_therapy": "first-line",
+        "recommendation_class": "Class I",
+        "evidence_level": "Level A",
+        "population": "Adults with type 2 diabetes",
+        "condition": "Type 2 Diabetes"
+      },
+      {
+        "recommendation_id": "70d97cf36276d0fb",
+        "guideline_id": "WHO_Diabetes_2020",
+        "recommendation_text": "For type 2 diabetes inadequately controlled with metformin, consider adding sulfonylureas (e.g., glimepiride) or DPP-4 inhibitors",
+        "drug_class": "Sulfonylureas, DPP-4 Inhibitors",
+        "line_of_therapy": "second-line",
+        "recommendation_class": "Class IIa",
+        "evidence_level": "Level B",
+        "population": "Adults with type 2 diabetes on metformin",
+        "condition": "Type 2 Diabetes"
+      },
+      {
+        "recommendation_id": "56f1d5e6e462fea9",
+        "guideline_id": "WHO_Diabetes_2020",
+        "recommendation_text": "For type 1 diabetes, insulin therapy is essential. Consider insulin human or insulin analogs",
+        "drug_class": "Insulin",
+        "line_of_therapy": "first-line",
+        "recommendation_class": "Class I",
+        "evidence_level": "Level A",
+        "population": "Adults with type 1 diabetes",
+        "condition": "Type 1 Diabetes"
+      }
+    ]
+  },
+  {
+    "guideline_id": "WHO_CVD_Prevention_2020",
+    "source": "WHO",
+    "title": "WHO Guidelines for Cardiovascular Disease Prevention",
+    "year": 2020,
+    "country": "GLOBAL",
+    "condition": "Cardiovascular Disease",
+    "guideline_type": "Prevention",
+    "category": "Cardiovascular Disease",
+    "recommendations": [
+      {
+        "recommendation_id": "381dec314e98410e",
+        "guideline_id": "WHO_CVD_Prevention_2020",
+        "recommendation_text": "For secondary prevention of cardiovascular disease, we recommend aspirin 75-150mg daily",
+        "drug_class": "Antiplatelet Agents",
+        "line_of_therapy": "first-line",
+        "recommendation_class": "Class I",
+        "evidence_level": "Level A",
+        "population": "Adults with established CVD",
+        "condition": "Cardiovascular Disease Prevention"
+      },
+      {
+        "recommendation_id": "338a9bc67d8202f5",
+        "guideline_id": "WHO_CVD_Prevention_2020",
+        "recommendation_text": "For adults with high cardiovascular risk, we recommend statin therapy (e.g., atorvastatin 20mg, simvastatin 40mg)",
+        "drug_class": "Statins",
+        "line_of_therapy": "first-line",
+        "recommendation_class": "Class I",
+        "evidence_level": "Level A",
+        "population": "Adults with high CVD risk",
+        "condition": "Cardiovascular Risk Reduction"
+      }
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "drug_rxcui": "221124",
+    "is_on_nlem": true,
+    "nlem_year": 2022,
+    "nlem_category": "Cardiovascular Medicines",
+    "cost_inr_per_month": null,
+    "generic_available": true,
+    "common_brands": []
+  },
+  {
+    "drug_rxcui": "1202",
+    "is_on_nlem": true,
+    "nlem_year": 2022,
+    "nlem_category": "Cardiovascular Medicines",
+    "cost_inr_per_month": null,
+    "generic_available": true,
+    "common_brands": []
+  },
+  {
+    "drug_rxcui": "29046",
+    "is_on_nlem": true,
+    "nlem_year": 2022,
+    "nlem_category": "Cardiovascular Medicines",
+    "cost_inr_per_month": null,
+    "generic_available": true,
+    "common_brands": []
+  },
+  {
+    "drug_rxcui": "203123",
+    "is_on_nlem": true,
+    "nlem_year": 2022,
+    "nlem_category": "Cardiovascular Medicines",
+    "cost_inr_per_month": null,
+    "generic_available": true,
+    "common_brands": []
+  },
+  {
+    "drug_rxcui": "104416",
+    "is_on_nlem": true,
+    "nlem_year": 2022,
+    "nlem_category": "Cardiovascular Medicines",
+    "cost_inr_per_month": null,
+    "generic_available": true,
+    "common_brands": []
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "formulary": [
+    {
+      "drug_name": "Metformin",
+      "category": "Diabetes",
+      "covered": true
+    },
+    {
+      "drug_name": "Atorvastatin",
+      "category": "Cardiovascular",
+      "covered": true
+    },
+    {
+      "drug_name": "Amlodipine",
+      "category": "Cardiovascular",
+      "covered": true
+    }
+  ]
+}

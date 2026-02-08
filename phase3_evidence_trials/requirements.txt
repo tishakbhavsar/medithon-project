@@ -1,0 +1,13 @@
+# Phase 3: Evidence & Trials Layer - Python Dependencies
+
+# HTTP requests for API clients
+requests>=2.31.0
+
+# XML parsing for PubMed responses (part of standard library)
+# No explicit install needed
+
+# Testing framework (part of standard library)
+# unittest
+
+# Optional: For enhanced JSON handling
+# python-dateutil>=2.8.2

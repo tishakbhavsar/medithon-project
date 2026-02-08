@@ -1,0 +1,173 @@
+[
+  {
+    "source": "Metformin",
+    "target": "AMPK",
+    "relationship": "TARGETS",
+    "action": "activates"
+  },
+  {
+    "source": "Metformin",
+    "target": "Glucose Metabolism",
+    "relationship": "AFFECTS_PATHWAY"
+  },
+  {
+    "source": "Metformin",
+    "target": "NCT00327691",
+    "relationship": "TESTED_IN"
+  },
+  {
+    "source": "Insulin Glargine",
+    "target": "NCT00000620",
+    "relationship": "TESTED_IN"
+  },
+  {
+    "source": "Amlodipine",
+    "target": "L-type Calcium Channel",
+    "relationship": "TARGETS",
+    "action": "blocks"
+  },
+  {
+    "source": "Amlodipine",
+    "target": "Calcium Signaling",
+    "relationship": "AFFECTS_PATHWAY"
+  },
+  {
+    "source": "Amlodipine",
+    "target": "NCT00327015",
+    "relationship": "TESTED_IN"
+  },
+  {
+    "source": "Atorvastatin",
+    "target": "HMG-CoA Reductase",
+    "relationship": "TARGETS",
+    "action": "inhibits"
+  },
+  {
+    "source": "Atorvastatin",
+    "target": "Cholesterol Biosynthesis",
+    "relationship": "AFFECTS_PATHWAY"
+  },
+  {
+    "source": "Atorvastatin",
+    "target": "NCT00327496",
+    "relationship": "TESTED_IN"
+  },
+  {
+    "source": "Lisinopril",
+    "target": "ACE",
+    "relationship": "TARGETS",
+    "action": "inhibits"
+  },
+  {
+    "source": "Lisinopril",
+    "target": "RAAS Pathway",
+    "relationship": "AFFECTS_PATHWAY"
+  },
+  {
+    "source": "Metoprolol",
+    "target": "Beta-1 Adrenergic Receptor",
+    "relationship": "TARGETS",
+    "action": "blocks"
+  },
+  {
+    "source": "Clopidogrel",
+    "target": "P2Y12 Receptor",
+    "relationship": "TARGETS",
+    "action": "blocks"
+  },
+  {
+    "source": "Clopidogrel",
+    "target": "NCT00222573",
+    "relationship": "TESTED_IN"
+  },
+  {
+    "source": "Amoxicillin",
+    "target": "Penicillin-Binding Protein",
+    "relationship": "TARGETS",
+    "action": "inhibits"
+  },
+  {
+    "source": "Ibuprofen",
+    "target": "COX-2",
+    "relationship": "TARGETS",
+    "action": "inhibits"
+  },
+  {
+    "source": "Ibuprofen",
+    "target": "Prostaglandin Synthesis",
+    "relationship": "AFFECTS_PATHWAY"
+  },
+  {
+    "source": "Diclofenac",
+    "target": "COX-2",
+    "relationship": "TARGETS",
+    "action": "inhibits"
+  },
+  {
+    "source": "Diclofenac",
+    "target": "Prostaglandin Synthesis",
+    "relationship": "AFFECTS_PATHWAY"
+  },
+  {
+    "source": "Omeprazole",
+    "target": "H+/K+ ATPase",
+    "relationship": "TARGETS",
+    "action": "inhibits"
+  },
+  {
+    "source": "Pantoprazole",
+    "target": "H+/K+ ATPase",
+    "relationship": "TARGETS",
+    "action": "inhibits"
+  },
+  {
+    "source": "ICMR Diabetes Management 2023",
+    "target": "Metformin",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "ICMR Diabetes Management 2023",
+    "target": "Glimepiride",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "ICMR Diabetes Management 2023",
+    "target": "Insulin Glargine",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "ICMR Diabetes Management 2023",
+    "target": "Sitagliptin",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "ICMR Hypertension Guidelines 2023",
+    "target": "Amlodipine",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "ICMR Hypertension Guidelines 2023",
+    "target": "Lisinopril",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "ICMR Hypertension Guidelines 2023",
+    "target": "Metoprolol",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "AHA/ACC Lipid Management",
+    "target": "Atorvastatin",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "WHO Essential Medicines - Antibiotics",
+    "target": "Amoxicillin",
+    "relationship": "RECOMMENDS"
+  },
+  {
+    "source": "WHO Essential Medicines - Antibiotics",
+    "target": "Azithromycin",
+    "relationship": "RECOMMENDS"
+  }
+]

@@ -1,0 +1,190 @@
+[
+  {
+    "approval_id": "india_221124_cdsco",
+    "drug_rxcui": "221124",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2010-03-15",
+    "approved_indications": [
+      "Hypertension",
+      "Angina",
+      "Heart failure"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Monitor heart rate",
+      "Avoid sudden discontinuation"
+    ]
+  },
+  {
+    "approval_id": "india_1202_cdsco",
+    "drug_rxcui": "1202",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2008-06-20",
+    "approved_indications": [
+      "Hypertension",
+      "Angina"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Contraindicated in asthma",
+      "Monitor pulse"
+    ]
+  },
+  {
+    "approval_id": "india_29046_cdsco",
+    "drug_rxcui": "29046",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2012-01-10",
+    "approved_indications": [
+      "Hypertension",
+      "Heart failure",
+      "Post-MI"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Monitor kidney function",
+      "Check potassium levels"
+    ]
+  },
+  {
+    "approval_id": "india_203123_cdsco",
+    "drug_rxcui": "203123",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2009-08-25",
+    "approved_indications": [
+      "Hypertension",
+      "Heart failure"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Monitor kidney function",
+      "Check potassium levels"
+    ]
+  },
+  {
+    "approval_id": "india_104416_cdsco",
+    "drug_rxcui": "104416",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2011-05-30",
+    "approved_indications": [
+      "Hypertension",
+      "Angina"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Monitor for peripheral edema"
+    ]
+  },
+  {
+    "approval_id": "india_235743_cdsco",
+    "drug_rxcui": "235743",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2005-11-12",
+    "approved_indications": [
+      "Type 2 Diabetes"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Monitor kidney function",
+      "Risk of lactic acidosis"
+    ]
+  },
+  {
+    "approval_id": "india_25789_cdsco",
+    "drug_rxcui": "25789",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2010-09-18",
+    "approved_indications": [
+      "Type 2 Diabetes"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Risk of hypoglycemia",
+      "Monitor blood glucose"
+    ]
+  },
+  {
+    "approval_id": "india_253182_cdsco",
+    "drug_rxcui": "253182",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2007-04-22",
+    "approved_indications": [
+      "Type 1 and Type 2 Diabetes"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Risk of hypoglycemia",
+      "Requires refrigeration"
+    ]
+  },
+  {
+    "approval_id": "india_36567_cdsco",
+    "drug_rxcui": "36567",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2009-12-05",
+    "approved_indications": [
+      "Dyslipidemia",
+      "Cardiovascular risk reduction"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Monitor liver enzymes",
+      "Risk of myopathy"
+    ]
+  },
+  {
+    "approval_id": "india_83367_cdsco",
+    "drug_rxcui": "83367",
+    "country": "India",
+    "regulatory_agency": "CDSCO",
+    "status": "approved",
+    "approval_date": "2011-07-14",
+    "approved_indications": [
+      "Dyslipidemia",
+      "Cardiovascular risk reduction"
+    ],
+    "restricted_indications": [
+      "nan"
+    ],
+    "special_warnings": [
+      "Monitor liver enzymes",
+      "Risk of myopathy"
+    ]
+  }
+]

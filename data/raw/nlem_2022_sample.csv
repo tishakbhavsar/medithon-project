@@ -1,0 +1,21 @@
+INN Name,Category,Dosage Forms,Strengths,Section
+Metoprolol,Cardiovascular Medicines,Tablet,25mg; 50mg; 100mg,Section 10
+Atenolol,Cardiovascular Medicines,Tablet,25mg; 50mg; 100mg,Section 10
+Lisinopril,Cardiovascular Medicines,Tablet,2.5mg; 5mg; 10mg,Section 10
+Enalapril,Cardiovascular Medicines,Tablet,2.5mg; 5mg; 10mg,Section 10
+Amlodipine,Cardiovascular Medicines,Tablet,2.5mg; 5mg; 10mg,Section 10
+Aspirin,Cardiovascular Medicines,Tablet,75mg; 100mg; 150mg,Section 10
+Clopidogrel,Cardiovascular Medicines,Tablet,75mg,Section 10
+Metformin,Medicines for Diabetes,Tablet,500mg; 850mg; 1000mg,Section 18
+Glibenclamide,Medicines for Diabetes,Tablet,2.5mg; 5mg,Section 18
+Insulin,Medicines for Diabetes,Injection,40IU/ml; 100IU/ml,Section 18
+Paracetamol,Analgesics,Tablet,500mg; 650mg,Section 2
+Ibuprofen,Analgesics,Tablet,200mg; 400mg,Section 2
+Diclofenac,Analgesics,Tablet,50mg; 75mg,Section 2
+Amoxicillin,Antibacterials,Capsule,250mg; 500mg,Section 6
+Ciprofloxacin,Antibacterials,Tablet,250mg; 500mg,Section 6
+Azithromycin,Antibacterials,Tablet,250mg; 500mg,Section 6
+Omeprazole,Medicines for Gastric Disorders,Capsule,20mg; 40mg,Section 17
+Ranitidine,Medicines for Gastric Disorders,Tablet,150mg; 300mg,Section 17
+Atorvastatin,Cardiovascular Medicines,Tablet,10mg; 20mg; 40mg,Section 10
+Simvastatin,Cardiovascular Medicines,Tablet,10mg; 20mg; 40mg,Section 10
